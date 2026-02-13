@@ -1,12 +1,65 @@
 {
   "employees": [
     {
-      "id": "b7a4",
-      "name": "Kruthika D"
+      "id": "b8f6",
+      "name": "kruthika",
+      "email": "kru@gamil.com",
+      "department": "cse"
     },
     {
-      "id": "dc88",
-      "name": "ram"
+      "id": "001d",
+      "name": "asd",
+      "email": "asd@gmail.com",
+      "department": "eee"
+    },
+    {
+      "id": "c1bf",
+      "name": "kruthika",
+      "email": "kruthika@gmail.com",
+      "password": "kru@123",
+      "department": "developer"
+    },
+    {
+      "id": "56cf",
+      "name": "kruthika",
+      "email": "kruthika@gmail.com",
+      "password": "kru@123",
+      "department": "developer"
+    },
+    {
+      "id": "6818",
+      "name": "qwe",
+      "email": "qwe@gmail.com",
+      "password": "kru@123",
+      "department": "sales"
+    },
+    {
+      "id": "1fa3",
+      "name": "ram",
+      "email": "ram@gmail.com",
+      "password": "ram@123",
+      "department": "manager"
+    },
+    {
+      "id": "af6d",
+      "name": "seetha",
+      "email": "seetha@gmail.com",
+      "password": "seetha@123",
+      "department": "sales"
+    },
+    {
+      "id": "a73a",
+      "name": "rashmitha",
+      "email": "rashmitha@gmail.com",
+      "password": "rash@gmail.com",
+      "department": "manager"
+    },
+    {
+      "id": "9ec5",
+      "name": "gowthu",
+      "email": "gowthu@gmail.com",
+      "password": "gowthu@123",
+      "department": "developer"
     }
   ]
 }
